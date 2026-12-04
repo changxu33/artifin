@@ -1,0 +1,1 @@
+streamlit>=1.36\nopenai>=1.40\npandas>=2.0\nnumpy>=1.26\nplotly>=5.20\nrequests>=2.31\n
