@@ -25,7 +25,7 @@ PortfolioPulse_AI/
 ├── requirements.txt
 ├── .env.example
 ├── ONE_PAGE_EXPLANATION.md  # Problem, solution, design rationale
-├── sample_output.md         # Output/report shape (illustrative, not live data)
+├── output         # Output/report shape (illustrative, not live data)
 └── README.md
 ```
 
